@@ -9,7 +9,7 @@
 - Member 2: Prerana S Naik
 - Member 3: Vijay Kumar K
 
-**Project Guide:** [Guide Name], [Designation]
+**Project Guide:** Dr. Umadevi V ,Professor
 
 **College Affiliation:**
 
