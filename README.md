@@ -13,7 +13,7 @@
 
 **College Affiliation:**
 
-Undergraduate, 5th Semester, Department of Computer Science and Engineering, B.M.S. College of Engineering, P.O. Box No. 1908, Bull Temple Road, Bengaluru, Karnataka, 560019, India.
+Postgraduate, M.Tech First Semester, Department of Computer Science and Engineering, B.M.S. College of Engineering, P.O. Box No. 1908, Bull Temple Road, Bengaluru, Karnataka, 560019, India.
 
 **Project Duration:** October 2026 – January 2027
 
